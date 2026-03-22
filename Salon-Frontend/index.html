@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Salon Queue System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Salon Queue System</h1>
+<h2>Add Salon</h2>
+<input type="text" id="salonName" placeholder="Salon Name">
+<input type="text" id="location" placeholder="Location">
+<input type="text" id="ownerName" placeholder="Owner Name">
+<button onclick="addSalon()">Add Salon</button>
+<hr>
+<h2>Add Customer</h2>
+<input type="number" id="salonId" placeholder="Salon ID">
+<input type="text" id="customerName" placeholder="Customer Name">
+<button onclick="addCustomer()">Add Customer</button>
+<hr>
+<h2>Check Queue</h2>
+<input type="number" id="queueSalonId" placeholder="Salon ID">
+<button onclick="getQueue()">Get Queue</button>
+<ul id="queueList"></ul>
+<hr>
+<h2>Best Salon</h2>
+<button onclick="bestSalon()">Find Best Salon</button>
+<p id="bestSalonResult"></p>
+<script src="script.js"></script>
+</body>
+</html>
